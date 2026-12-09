@@ -1,0 +1,48 @@
+{
+  "dataset": "amazon",
+  "test_instances": 100,
+  "ranking_metrics": {
+    "rb": {
+      "Recall@5": 0.06,
+      "Recall@10": 0.09,
+      "MRR@5": 0.0365,
+      "MRR@10": 0.04083333333333333,
+      "NDCG@5": 0.042043821725424764,
+      "NDCG@10": 0.052058613730764085
+    },
+    "rs": {
+      "Recall@5": 0.13,
+      "Recall@10": 0.22,
+      "MRR@5": 0.057166666666666664,
+      "MRR@10": 0.06968650793650794,
+      "NDCG@5": 0.07470370656729804,
+      "NDCG@10": 0.10433643232392872
+    },
+    "rf": {
+      "Recall@5": 0.09,
+      "Recall@10": 0.13,
+      "MRR@5": 0.04683333333333333,
+      "MRR@10": 0.052833333333333336,
+      "NDCG@5": 0.057221647333484754,
+      "NDCG@10": 0.0707985112099043
+    }
+  },
+  "mean_semantic_gain_ndcg_10": 0.05227781859316463,
+  "mean_gated_gain_ndcg_10": 0.018739897479140212,
+  "median_semantic_gain_ndcg_10": 0.0,
+  "median_gated_gain_ndcg_10": 0.0,
+  "semantic_outcomes": {
+    "neutral": 84,
+    "beneficial": 14,
+    "harmful": 2
+  },
+  "gated_outcomes": {
+    "neutral": 96,
+    "beneficial": 4
+  },
+  "semantic_harm_rate": 0.02,
+  "gated_harm_rate": 0,
+  "semantic_corrections_accepted": 21,
+  "behavioral_rankings_retained": 79,
+  "gate_acceptance_percentage": 21.0
+}

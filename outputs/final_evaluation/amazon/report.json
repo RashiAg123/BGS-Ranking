@@ -1,0 +1,39 @@
+{
+  "status": "blocked_final_evaluation",
+  "instances_available": 20,
+  "valid_three_ranking_instances": 0,
+  "instances_missing_final_evaluation_data": 20,
+  "missing_instance_ids": [
+    "AE7Y5RLYIKHOZB5NKKOEKYG2SPSQ:1668436186891",
+    "AEFKF6R2GUSK2AWPSWRR4ZO36JVQ:1606976242921",
+    "AEVPPTMG43C6GWSR7I2UGRQN7WFQ:1663827329757",
+    "AFE7OXQ2GPXOICDFCLDEOW55SKLA:1573610892039",
+    "AFIWYBPRAGQIAJOBA4QGIKL2BZAQ:1597796839392",
+    "AFSKPY37N3C43SOI5IEXEK5JSIYA:1643545217473",
+    "AFTC6ZR5IKNRDG5JCPVNVMU3XV2Q:1603918014826",
+    "AFZUK3MTBIBEDQOPAK3OATUOUKLA:1673287008981",
+    "AG35BKPUEUMX7LV5YLOQ5YCQ3GOA:1514400140400",
+    "AGBFYI2DDIKXC5Y4FARTYDTQBMFQ:1578593798362",
+    "AGCI7FAH4GL5FI65HYLKWTMFZ2CQ:1565130879386",
+    "AGJSTXSEWFVQWVQINO6QKMNBUUNA:1633126163370",
+    "AGKFRCDY4WBW4RH6GFYFJ3T3XBSA:1554774029793",
+    "AGPR2UDFIJJCBA3EKFEEAJBWKROQ:1671550358512",
+    "AH6PLOGWYIVIWLJTY756BHNFD4YA:1645290550218",
+    "AHCPZDDPHJE3G7M6ST5WGRPLXHOA:1650590494801",
+    "AHGAOIZVODNHYMNCBV4DECZH42UQ:1640636145989",
+    "AHITBJSS7KYUBVZPX7M2WJCOIVKQ:1560028052317",
+    "AHLC5H2CEWSAOXOA53VIIROLPZKA:1649855719384",
+    "AHZ6XMOLEWA67S3TX7IWEXXGWSOA:1626673539654"
+  ],
+  "predictor_status": "development_smoke_test_only",
+  "gate_status": "blocked_insufficient_training_data",
+  "reason": "Only smoke-test predictors exist and Step 8 produced no probabilities, decisions or Rf.",
+  "verification": {
+    "semantic_gain_matches_step5": true,
+    "counts_match_rows": true,
+    "three_ranking_alignment": "not verifiable: Rf absent",
+    "gate_decision_match": "not verifiable: decisions absent",
+    "predictor_input_leakage": "No predictor invoked by Step 9"
+  },
+  "limitation": "Twenty development instances per domain do not support generalization claims. No actual benefit-gated experiment completed."
+}

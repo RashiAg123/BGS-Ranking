@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "Recall@5": 0.32635033877414454,
+    "MRR@5": 0.18317954396327873,
+    "NDCG@5": 0.21055957655398969,
+    "Recall@10": 0.5142353776089695,
+    "MRR@10": 0.2106525312808384,
+    "NDCG@10": 0.2755092258836485
+  },
+  "checks": {
+    "empty_or_unknown_histories": 2218,
+    "cold_candidates": 2543679,
+    "all_zero_score_impressions": 24159,
+    "zero_positive_impressions": 0,
+    "impressions": 73152,
+    "candidates": 2740998
+  },
+  "training_history_rows": 156965,
+  "excluded_training_rows_at_or_after_dev_start": 0,
+  "training_items": 33195,
+  "training_user_item_edges": 915011,
+  "latest_training_history_timestamp": "2019-11-14T23:59:13",
+  "dev_start": "2019-11-15T00:00:01",
+  "aggregation": "Macro average across all dev impressions; zero-positive lists score 0",
+  "tie_break": "news_id ascending",
+  "model": "Mean cosine similarity to known history items"
+}

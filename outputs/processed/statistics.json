@@ -1,0 +1,46 @@
+{
+  "train/news.tsv": {
+    "raw_rows": 51282,
+    "valid_rows": 51282
+  },
+  "dev/news.tsv": {
+    "raw_rows": 42416,
+    "valid_rows": 42416,
+    "duplicate_ids": 28460
+  },
+  "train/behaviors.tsv": {
+    "raw_rows": 156965,
+    "missing_news_history_occurrences": 0,
+    "missing_news_candidate_occurrences": 0,
+    "empty_histories": 3238,
+    "zero_positive_impressions": 0,
+    "clicked_candidates": 236344,
+    "non_clicked_candidates": 5607100,
+    "history_items": 5028276,
+    "history_candidate_overlap": 14414,
+    "clean_rows": 156965,
+    "duplicate_history_tokens_removed": 79363,
+    "unique_users": 50000,
+    "earliest": "2019-11-09T00:00:19",
+    "latest": "2019-11-14T23:59:13",
+    "missing_news_ids": []
+  },
+  "dev/behaviors.tsv": {
+    "raw_rows": 73152,
+    "missing_news_history_occurrences": 0,
+    "missing_news_candidate_occurrences": 0,
+    "empty_histories": 2214,
+    "zero_positive_impressions": 0,
+    "clicked_candidates": 111383,
+    "non_clicked_candidates": 2629615,
+    "history_items": 2329734,
+    "history_candidate_overlap": 1417,
+    "clean_rows": 73152,
+    "duplicate_history_tokens_removed": 32780,
+    "unique_users": 50000,
+    "earliest": "2019-11-15T00:00:01",
+    "latest": "2019-11-15T23:58:03",
+    "missing_news_ids": []
+  },
+  "unique_news": 65238
+}

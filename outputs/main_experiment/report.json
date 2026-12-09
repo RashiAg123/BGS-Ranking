@@ -1,0 +1,170 @@
+{
+  "status": "completed",
+  "reports": {
+    "mind": {
+      "status": "completed",
+      "dataset": "mind",
+      "seed": 42,
+      "instances": {
+        "train": 300,
+        "validation": 100,
+        "test": 100
+      },
+      "unique_users": 500,
+      "candidates": 18860,
+      "unique_required_items": 6361,
+      "embedding": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "dimension": 384,
+        "items": 6361,
+        "reused_prior_vectors": 612,
+        "newly_encoded_vectors": 5749,
+        "metadata_lines_scanned": 65202,
+        "missing_metadata": 0,
+        "empty_text": 0,
+        "cache_reused": true
+      },
+      "selected_predictor": "random_forest",
+      "final_test": {
+        "dataset": "mind",
+        "test_instances": 100,
+        "ranking_metrics": {
+          "rb": {
+            "Recall@5": 0.2606111111111111,
+            "Recall@10": 0.4351111111111111,
+            "MRR@5": 0.206,
+            "MRR@10": 0.2266468253968254,
+            "NDCG@5": 0.20590261997027356,
+            "NDCG@10": 0.2631412673156715
+          },
+          "rs": {
+            "Recall@5": 0.3965,
+            "Recall@10": 0.5727222222222222,
+            "MRR@5": 0.26866666666666666,
+            "MRR@10": 0.29207539682539685,
+            "NDCG@5": 0.28363122613321556,
+            "NDCG@10": 0.347279781037284
+          },
+          "rf": {
+            "Recall@5": 0.3826111111111111,
+            "Recall@10": 0.5416111111111112,
+            "MRR@5": 0.2825,
+            "MRR@10": 0.3020079365079365,
+            "NDCG@5": 0.291743485314042,
+            "NDCG@10": 0.34616947339270526
+          }
+        },
+        "mean_semantic_gain_ndcg_10": 0.08413851372161252,
+        "mean_gated_gain_ndcg_10": 0.08302820607703378,
+        "median_semantic_gain_ndcg_10": 0.0,
+        "median_gated_gain_ndcg_10": 0.0,
+        "semantic_outcomes": {
+          "harmful": 25,
+          "beneficial": 37,
+          "neutral": 38
+        },
+        "gated_outcomes": {
+          "harmful": 15,
+          "neutral": 59,
+          "beneficial": 26
+        },
+        "semantic_harm_rate": 0.25,
+        "gated_harm_rate": 0.15,
+        "semantic_corrections_accepted": 53,
+        "behavioral_rankings_retained": 47,
+        "gate_acceptance_percentage": 53.0
+      },
+      "elapsed_seconds": 13.778715372085571,
+      "leakage_checks": [
+        "train/validation/test users are disjoint",
+        "semantic user vector uses saved pre-event history only",
+        "clicked/target labels are evaluation targets, never predictor features",
+        "model selection uses validation metrics only",
+        "final gate evaluation uses untouched test users only"
+      ],
+      "limitations": "Laptop-scale 500-user experiment. MIND uses saved impression candidates; Amazon uses saved sampled-negative candidate sets, so metrics are not directly comparable."
+    },
+    "amazon": {
+      "status": "completed",
+      "dataset": "amazon",
+      "seed": 42,
+      "instances": {
+        "train": 300,
+        "validation": 100,
+        "test": 100
+      },
+      "unique_users": 500,
+      "candidates": 50000,
+      "unique_required_items": 29576,
+      "embedding": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "dimension": 384,
+        "items": 29576,
+        "reused_prior_vectors": 1894,
+        "newly_encoded_vectors": 27682,
+        "metadata_lines_scanned": 1505068,
+        "missing_metadata": 0,
+        "empty_text": 0,
+        "cache_reused": true
+      },
+      "selected_predictor": "random_forest",
+      "final_test": {
+        "dataset": "amazon",
+        "test_instances": 100,
+        "ranking_metrics": {
+          "rb": {
+            "Recall@5": 0.06,
+            "Recall@10": 0.09,
+            "MRR@5": 0.0365,
+            "MRR@10": 0.04083333333333333,
+            "NDCG@5": 0.042043821725424764,
+            "NDCG@10": 0.052058613730764085
+          },
+          "rs": {
+            "Recall@5": 0.13,
+            "Recall@10": 0.22,
+            "MRR@5": 0.057166666666666664,
+            "MRR@10": 0.06968650793650794,
+            "NDCG@5": 0.07470370656729804,
+            "NDCG@10": 0.10433643232392872
+          },
+          "rf": {
+            "Recall@5": 0.09,
+            "Recall@10": 0.13,
+            "MRR@5": 0.04683333333333333,
+            "MRR@10": 0.052833333333333336,
+            "NDCG@5": 0.057221647333484754,
+            "NDCG@10": 0.0707985112099043
+          }
+        },
+        "mean_semantic_gain_ndcg_10": 0.05227781859316463,
+        "mean_gated_gain_ndcg_10": 0.018739897479140212,
+        "median_semantic_gain_ndcg_10": 0.0,
+        "median_gated_gain_ndcg_10": 0.0,
+        "semantic_outcomes": {
+          "neutral": 84,
+          "beneficial": 14,
+          "harmful": 2
+        },
+        "gated_outcomes": {
+          "neutral": 96,
+          "beneficial": 4
+        },
+        "semantic_harm_rate": 0.02,
+        "gated_harm_rate": 0,
+        "semantic_corrections_accepted": 21,
+        "behavioral_rankings_retained": 79,
+        "gate_acceptance_percentage": 21.0
+      },
+      "elapsed_seconds": 12.047948360443115,
+      "leakage_checks": [
+        "train/validation/test users are disjoint",
+        "semantic user vector uses saved pre-event history only",
+        "clicked/target labels are evaluation targets, never predictor features",
+        "model selection uses validation metrics only",
+        "final gate evaluation uses untouched test users only"
+      ],
+      "limitations": "Laptop-scale 500-user experiment. MIND uses saved impression candidates; Amazon uses saved sampled-negative candidate sets, so metrics are not directly comparable."
+    }
+  }
+}

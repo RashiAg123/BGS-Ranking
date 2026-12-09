@@ -1,0 +1,19 @@
+{
+  "status": "blocked_insufficient_training_data",
+  "gate_logic_implemented": true,
+  "predictor_status": "development_smoke_test_only",
+  "models_loaded": [],
+  "available_model_artifacts": [
+    "logistic_regression_smoke.joblib",
+    "random_forest_smoke.joblib"
+  ],
+  "instances_in_source": 20,
+  "instances_gated": 0,
+  "predicted_probabilities": null,
+  "semantic_corrections_applied": null,
+  "behavioral_rankings_retained": null,
+  "final_rankings_generated": false,
+  "reason": "Models are smoke-test artifacts only, not validated or calibrated predictors. No final evaluation or gate was performed.",
+  "next_requirement": "A validated predictor and explicit out-of-sample prediction provenance are needed before wiring real predictions to this gate.",
+  "note": "No dummy predictions, default decisions, or final ranking files are emitted. Independent tests use synthetic fixtures only."
+}

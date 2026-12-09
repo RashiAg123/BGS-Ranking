@@ -1,0 +1,39 @@
+{
+  "status": "blocked_final_evaluation",
+  "instances_available": 20,
+  "valid_three_ranking_instances": 0,
+  "instances_missing_final_evaluation_data": 20,
+  "missing_instance_ids": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "predictor_status": "development_smoke_test_only",
+  "gate_status": "blocked_insufficient_training_data",
+  "reason": "Only smoke-test predictors exist and Step 8 produced no probabilities, decisions or Rf.",
+  "verification": {
+    "semantic_gain_matches_step5": true,
+    "counts_match_rows": true,
+    "three_ranking_alignment": "not verifiable: Rf absent",
+    "gate_decision_match": "not verifiable: decisions absent",
+    "predictor_input_leakage": "No predictor invoked by Step 9"
+  },
+  "limitation": "Twenty development instances per domain do not support generalization claims. No actual benefit-gated experiment completed."
+}

@@ -1,0 +1,24 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "item_text": "Title and Abstract",
+  "item_embeddings": {
+    "input_items": 8,
+    "embedded_items": 8,
+    "empty_text_items": 0,
+    "dimension": 384
+  },
+  "dev_user_embeddings": {
+    "history_items_total": 37,
+    "history_items_with_embedding": 0,
+    "history_items_without_embedding": 37,
+    "zero_history_representations": 3,
+    "instances": 3,
+    "dimension": 384
+  },
+  "leakage_rule": "Each representation reads only the cleaned dev history field; candidates and click labels are not read.",
+  "validation": {
+    "item_mapping_count": 8,
+    "embedding_rows": 8,
+    "dev_embedding_rows": 3
+  }
+}

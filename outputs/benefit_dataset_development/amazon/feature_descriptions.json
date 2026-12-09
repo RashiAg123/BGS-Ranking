@@ -1,0 +1,141 @@
+{
+  "features": {
+    "behavioral_mean": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "behavioral_maximum": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "behavioral_minimum": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "behavioral_variance": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "behavioral_margin": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "semantic_mean": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "semantic_maximum": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "semantic_minimum": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "semantic_variance": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "semantic_margin": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "behavioral_top_score": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "history_length": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "candidate_count": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "average_semantic_similarity": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "mean_absolute_displacement": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "maximum_displacement": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "changed_positions": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "changed_percentage": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "top_5_overlap": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "top_10_overlap": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "score_difference": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "score_correlation_defined": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    },
+    "score_correlation": {
+      "source": "Step 4 saved scores/ranks (Step 3 selected history for history_length)",
+      "leakage_assessment": "Computed without outcome labels; available after scoring and before gating"
+    }
+  },
+  "definitions": {
+    "variance": "Population variance",
+    "margin": "Largest minus second-largest raw score",
+    "overlap": "Intersection of Rb and Rs top-k IDs divided by min(k, candidate count)",
+    "score_difference": "Mean absolute difference of saved within-instance normalized behavioral and semantic scores",
+    "score_correlation": "Pearson correlation of raw scores; undefined for constant vectors. Encoded as 0 with score_correlation_defined=0; this is a placeholder, not measured zero correlation.",
+    "average_semantic_similarity": "Alias of semantic_mean; redundant intentionally to match requested feature list",
+    "mean_absolute_displacement": "Mean absolute difference between Rb and Rs ranks",
+    "changed_percentage": "100 times changed candidate count divided by candidate count"
+  },
+  "identifier_columns": [
+    "instance_id"
+  ],
+  "identifier_rule": "Join key only, never a predictor input",
+  "input_columns": [
+    "behavioral_mean",
+    "behavioral_maximum",
+    "behavioral_minimum",
+    "behavioral_variance",
+    "behavioral_margin",
+    "semantic_mean",
+    "semantic_maximum",
+    "semantic_minimum",
+    "semantic_variance",
+    "semantic_margin",
+    "behavioral_top_score",
+    "history_length",
+    "candidate_count",
+    "average_semantic_similarity",
+    "mean_absolute_displacement",
+    "maximum_displacement",
+    "changed_positions",
+    "changed_percentage",
+    "top_5_overlap",
+    "top_10_overlap",
+    "score_difference",
+    "score_correlation_defined",
+    "score_correlation"
+  ],
+  "target_columns": [
+    "benefit",
+    "gain_at_10",
+    "outcome",
+    "harm"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "semantic_mean_gain": 0.09821315434523954,
+  "semantic_outcomes": {
+    "beneficial": {
+      "count": 4,
+      "percentage": 20
+    },
+    "neutral": {
+      "count": 16,
+      "percentage": 80
+    },
+    "harmful": {
+      "count": 0,
+      "percentage": 0
+    }
+  },
+  "semantic_harm_rate": 0.0,
+  "gated_mean_gain": null,
+  "gated_harm_rate": null,
+  "gate_accepted": null,
+  "gate_retained": null,
+  "gate_acceptance_percentage": null
+}

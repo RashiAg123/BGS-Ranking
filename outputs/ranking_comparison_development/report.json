@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "status": "completed",
+  "mind": {
+    "dataset": "mind",
+    "input": {
+      "corrected_instances": 20,
+      "behavioral_instances_found": 20,
+      "corrected_candidates": 664,
+      "behavioral_candidates_found": 664
+    },
+    "gain_definition": "Gain@10 = NDCG@10(Rs) - NDCG@10(Rb)",
+    "gain_tolerance": 1e-12,
+    "outcome_rule": "gain > tolerance: beneficial; abs(gain) <= tolerance: neutral; gain < -tolerance: harmful",
+    "metric_protocol": "The existing ranking_metrics function is applied to the same candidate set and ground-truth labels for Rb and Rs.",
+    "aggregate": {
+      "valid_instances_evaluated": 20,
+      "instances_with_missing_or_invalid_evaluation_data": 0,
+      "beneficial_instances": 10,
+      "beneficial_percentage": 50.0,
+      "neutral_instances": 6,
+      "neutral_percentage": 30.0,
+      "harmful_instances": 4,
+      "harmful_percentage": 20.0,
+      "mean_gain_ndcg_10": 0.10499783397608943,
+      "median_gain_ndcg_10": 0.004336866885771173,
+      "mean_rb_ndcg_5": 0.1592208379459742,
+      "mean_rs_ndcg_5": 0.24117066885504698,
+      "mean_rb_ndcg_10": 0.2588615331825978,
+      "mean_rs_ndcg_10": 0.3638593671586872,
+      "mean_candidate_rank_displacement": 9.843594071748583,
+      "mean_instance_rank_change_proportion": 0.9328247710426295
+    },
+    "issues_written": 0,
+    "scope_note": "These 20-instance development-sample results verify the pipeline only and are not thesis-level generalization claims."
+  },
+  "amazon": {
+    "dataset": "amazon",
+    "input": {
+      "corrected_instances": 20,
+      "behavioral_instances_found": 20,
+      "corrected_candidates": 2000,
+      "behavioral_candidates_found": 2000
+    },
+    "gain_definition": "Gain@10 = NDCG@10(Rs) - NDCG@10(Rb)",
+    "gain_tolerance": 1e-12,
+    "outcome_rule": "gain > tolerance: beneficial; abs(gain) <= tolerance: neutral; gain < -tolerance: harmful",
+    "metric_protocol": "The existing ranking_metrics function is applied to the same candidate set and ground-truth labels for Rb and Rs.",
+    "aggregate": {
+      "valid_instances_evaluated": 20,
+      "instances_with_missing_or_invalid_evaluation_data": 0,
+      "beneficial_instances": 4,
+      "beneficial_percentage": 20.0,
+      "neutral_instances": 16,
+      "neutral_percentage": 80.0,
+      "harmful_instances": 0,
+      "harmful_percentage": 0.0,
+      "mean_gain_ndcg_10": 0.09821315434523954,
+      "median_gain_ndcg_10": 0.0,
+      "mean_rb_ndcg_5": 0.0,
+      "mean_rs_ndcg_5": 0.05,
+      "mean_rb_ndcg_10": 0.0,
+      "mean_rs_ndcg_10": 0.09821315434523954,
+      "mean_candidate_rank_displacement": 31.947,
+      "mean_instance_rank_change_proportion": 0.9675
+    },
+    "issues_written": 0,
+    "scope_note": "These 20-instance development-sample results verify the pipeline only and are not thesis-level generalization claims."
+  }
+}

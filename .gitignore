@@ -1,0 +1,97 @@
+
+# ==========================================
+# PYTHON CACHE AND COMPILED FILES
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# IDE AND EDITOR FILES
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# MODEL WEIGHTS AND GENERATED EMBEDDINGS
+# ==========================================
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.ckpt
+
+# Hugging Face and transformer model caches
+**/model_cache/
+**/.cache/
+**/models--*/
+
+# ==========================================
+# RAW DATASETS
+# ==========================================
+data/
+datasets/
+
+# ==========================================
+# LARGE PROCESSED DATASETS
+# ==========================================
+outputs/processed/*.jsonl
+outputs/amazon/processed/*.jsonl
+
+# ==========================================
+# LARGE GENERATED OUTPUTS
+# ==========================================
+outputs/baseline/rb_dev.csv
+
+# ==========================================
+# TEMPORARY FILES AND VISUALIZATIONS
+# ==========================================
+tmp/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# JUPYTER NOTEBOOK CHECKPOINTS
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# BUILD AND DISTRIBUTION FILES
+# ==========================================
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+$RECYCLE.BIN/

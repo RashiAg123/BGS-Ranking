@@ -1,0 +1,68 @@
+{
+  "protocol": {
+    "type": "Chronological next-item evaluation with one positive target and uniformly sampled negatives",
+    "negative_count_requested": 99,
+    "random_seed": 42,
+    "candidate_construction": "Each event contains its held-out target plus up to N distinct catalog products sampled uniformly without replacement. Products in that event history and the target are excluded from negatives.",
+    "ranking": "Mean cosine similarity between the candidate and known products in the event history; ties use product ID ascending.",
+    "validation_model": "Target interactions from train strictly before each validation event timestamp.",
+    "test_model": "Target interactions from train and validation strictly before each test event timestamp.",
+    "limitation": "Metrics use sampled candidate sets and are not directly comparable with MIND impression-ranking metrics or full-catalog rankings."
+  },
+  "validation": {
+    "metrics": {
+      "Recall@5": 0.044,
+      "MRR@5": 0.022519999999999995,
+      "NDCG@5": 0.027843034259668366,
+      "Recall@10": 0.068,
+      "MRR@10": 0.025616269841269832,
+      "NDCG@10": 0.03549765326886417
+    },
+    "checks": {
+      "evaluations": 5000,
+      "candidates": 500000,
+      "cold_targets": 2757,
+      "unknown_or_empty_histories": 0,
+      "all_zero_score_evaluations": 1409
+    },
+    "fit": {
+      "source_events_total": 67131,
+      "source_events_used_before_last_evaluation": 67131,
+      "products_seen_before_last_evaluation": 41387,
+      "user_item_edges_before_last_evaluation": 67131,
+      "time_rule": "Each evaluation uses source events strictly earlier than its own timestamp"
+    },
+    "evaluation_timestamp_range_ms": [
+      1221687191000,
+      1679002038949
+    ]
+  },
+  "test": {
+    "metrics": {
+      "Recall@5": 0.0474,
+      "MRR@5": 0.02313333333333332,
+      "NDCG@5": 0.029147746691504575,
+      "Recall@10": 0.0712,
+      "MRR@10": 0.026338015873015864,
+      "NDCG@10": 0.03687321136357467
+    },
+    "checks": {
+      "evaluations": 5000,
+      "candidates": 500000,
+      "cold_targets": 2644,
+      "unknown_or_empty_histories": 0,
+      "all_zero_score_evaluations": 1115
+    },
+    "fit": {
+      "source_events_total": 72131,
+      "source_events_used_before_last_evaluation": 72131,
+      "products_seen_before_last_evaluation": 43686,
+      "user_item_edges_before_last_evaluation": 72131,
+      "time_rule": "Each evaluation uses source events strictly earlier than its own timestamp"
+    },
+    "evaluation_timestamp_range_ms": [
+      1269311633000,
+      1679106908237
+    ]
+  }
+}

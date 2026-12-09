@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "preprocessing": {
+    "version": 1,
+    "max_users": 5000,
+    "sources": {
+      "train": {
+        "size": 1831286486,
+        "modified_ns": 1737063492000000000
+      },
+      "valid": {
+        "size": 229286007,
+        "modified_ns": 1737063504000000000
+      },
+      "test": {
+        "size": 247337297,
+        "modified_ns": 1737063467000000000
+      }
+    }
+  },
+  "negative_count": 99,
+  "seed": 42
+}

@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "instances": 20,
+  "feature_count": 23,
+  "outcomes": {
+    "beneficial": 4,
+    "neutral": 16
+  },
+  "benefit_1": 4,
+  "benefit_0": 16,
+  "undefined_correlations": 5,
+  "checks": "Unique IDs, exact Step 3/4/5 alignment, finite features, label agreement and Step 5 counts passed",
+  "limitations": "20 instances are too small for reliable Benefit Predictor training. Histories rely on upstream temporal validity; Amazon sampled candidates and MIND impression candidates are different protocols."
+}

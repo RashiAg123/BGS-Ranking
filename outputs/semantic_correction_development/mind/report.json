@@ -1,0 +1,38 @@
+{
+  "dataset": "mind",
+  "configuration": {
+    "behavioral_weight": 0.8,
+    "semantic_weight": 0.2,
+    "normalization": "Min-max separately within each recommendation instance. Constant or unavailable score sets receive normalized value 0.",
+    "tie_break": "Corrected-score descending, then original behavioral rank ascending."
+  },
+  "input": {
+    "sampled_instances": 20,
+    "baseline_instances_found": 20,
+    "baseline_candidates_found": 664
+  },
+  "candidate_text_collection": {
+    "news_lines_scanned": 65042,
+    "requested_item_ids": 351,
+    "matched_item_ids": 351,
+    "unmatched_item_ids": 0
+  },
+  "candidate_embeddings": {
+    "candidate_ids_requested": 351,
+    "candidate_ids_reused_from_step3": 0,
+    "candidate_embeddings_generated": 351,
+    "candidate_ids_missing_or_empty_text": 0,
+    "deadline_reached_during_embedding": false
+  },
+  "semantic_correction": {
+    "semantic_scores_available": 664,
+    "behavioral_normalization_min_max": 11,
+    "semantic_normalization_min_max": 20,
+    "instances_processed": 20,
+    "candidates_processed": 664,
+    "positions_changed": 624,
+    "behavioral_normalization_constant_scores_zeroed": 9,
+    "deadline_reached_during_ranking": false
+  },
+  "leakage_rule": "Only existing Step 3 history-based user vectors are used. Candidate IDs are used only to obtain candidate text/embeddings. Labels and targets are not used to calculate scores or ranks."
+}

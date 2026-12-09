@@ -1,0 +1,35 @@
+{
+  "dataset": "amazon",
+  "instances_requested": 20,
+  "history_item_ids_required": 439,
+  "text_collection": {
+    "metadata_lines_scanned": 1371043,
+    "stopped_after_all_required_ids_found": 1,
+    "requested_item_ids": 439,
+    "matched_item_ids": 439,
+    "unmatched_item_ids": 0
+  },
+  "item_embeddings": {
+    "text_items_found": 439,
+    "empty_text_items": 0,
+    "embedded_items": 439,
+    "dimension": 384,
+    "deadline_reached_during_embedding": false
+  },
+  "user_embeddings": {
+    "history_items_total": 443,
+    "history_items_with_embedding": 443,
+    "history_items_without_embedding": 0,
+    "instances": 20,
+    "dimension": 384
+  },
+  "text_character_limit": 1000,
+  "batch_size": 8,
+  "leakage_rule": "Only available history IDs are selected and read. MIND candidates/click labels and Amazon target products are not read.",
+  "validation": {
+    "id_mapping_rows": 439,
+    "embedding_rows": 439,
+    "user_embedding_rows": 20,
+    "mapping_matches_embeddings": true
+  }
+}

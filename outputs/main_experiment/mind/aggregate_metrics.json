@@ -1,0 +1,49 @@
+{
+  "dataset": "mind",
+  "test_instances": 100,
+  "ranking_metrics": {
+    "rb": {
+      "Recall@5": 0.2606111111111111,
+      "Recall@10": 0.4351111111111111,
+      "MRR@5": 0.206,
+      "MRR@10": 0.2266468253968254,
+      "NDCG@5": 0.20590261997027356,
+      "NDCG@10": 0.2631412673156715
+    },
+    "rs": {
+      "Recall@5": 0.3965,
+      "Recall@10": 0.5727222222222222,
+      "MRR@5": 0.26866666666666666,
+      "MRR@10": 0.29207539682539685,
+      "NDCG@5": 0.28363122613321556,
+      "NDCG@10": 0.347279781037284
+    },
+    "rf": {
+      "Recall@5": 0.3826111111111111,
+      "Recall@10": 0.5416111111111112,
+      "MRR@5": 0.2825,
+      "MRR@10": 0.3020079365079365,
+      "NDCG@5": 0.291743485314042,
+      "NDCG@10": 0.34616947339270526
+    }
+  },
+  "mean_semantic_gain_ndcg_10": 0.08413851372161252,
+  "mean_gated_gain_ndcg_10": 0.08302820607703378,
+  "median_semantic_gain_ndcg_10": 0.0,
+  "median_gated_gain_ndcg_10": 0.0,
+  "semantic_outcomes": {
+    "harmful": 25,
+    "beneficial": 37,
+    "neutral": 38
+  },
+  "gated_outcomes": {
+    "harmful": 15,
+    "neutral": 59,
+    "beneficial": 26
+  },
+  "semantic_harm_rate": 0.25,
+  "gated_harm_rate": 0.15,
+  "semantic_corrections_accepted": 53,
+  "behavioral_rankings_retained": 47,
+  "gate_acceptance_percentage": 53.0
+}

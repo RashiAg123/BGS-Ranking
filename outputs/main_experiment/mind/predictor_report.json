@@ -1,0 +1,75 @@
+{
+  "selection_rule": "Highest validation PR-AUC; ROC-AUC then model name break ties",
+  "selected_model": "random_forest",
+  "threshold": 0.5,
+  "features": [
+    "behavioral_mean",
+    "behavioral_maximum",
+    "behavioral_minimum",
+    "behavioral_variance",
+    "behavioral_margin",
+    "semantic_mean",
+    "semantic_maximum",
+    "semantic_minimum",
+    "semantic_variance",
+    "semantic_margin",
+    "behavioral_top_score",
+    "history_length",
+    "candidate_count",
+    "mean_absolute_displacement",
+    "maximum_displacement",
+    "changed_positions",
+    "changed_percentage",
+    "top_5_overlap",
+    "top_10_overlap",
+    "score_difference",
+    "score_correlation_defined",
+    "score_correlation"
+  ],
+  "sizes": {
+    "train": 300,
+    "validation": 100,
+    "test": 100
+  },
+  "class_counts": {
+    "train": {
+      "0": 180,
+      "1": 120
+    },
+    "validation": {
+      "0": 59,
+      "1": 41
+    },
+    "test": {
+      "0": 63,
+      "1": 37
+    }
+  },
+  "validation_metrics": {
+    "logistic_regression": {
+      "precision": 0.6078431372549019,
+      "recall": 0.7560975609756098,
+      "f1": 0.6739130434782609,
+      "brier": 0.19774413086682546,
+      "roc_auc": 0.767259198015709,
+      "pr_auc": 0.6728738667238554
+    },
+    "random_forest": {
+      "precision": 0.6521739130434783,
+      "recall": 0.7317073170731707,
+      "f1": 0.6896551724137931,
+      "brier": 0.19005826311116766,
+      "roc_auc": 0.78462174452253,
+      "pr_auc": 0.711636010452124
+    }
+  },
+  "held_out_test_metrics_selected_model": {
+    "precision": 0.49056603773584906,
+    "recall": 0.7027027027027027,
+    "f1": 0.5777777777777777,
+    "brier": 0.22990523986834682,
+    "roc_auc": 0.6773916773916774,
+    "pr_auc": 0.557219095094327
+  },
+  "test_metrics_used_for_model_selection": false
+}

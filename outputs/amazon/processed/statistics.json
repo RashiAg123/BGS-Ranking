@@ -1,0 +1,62 @@
+{
+  "train": {
+    "raw_rows": 12191484,
+    "valid_rows": 12191484,
+    "empty_histories": 5000,
+    "history_items": 2304776,
+    "target_in_history": 0,
+    "repeated_history_items": 0,
+    "clean_rows": 67131,
+    "valid_rows_excluded_by_subset": 12124353,
+    "selected_unique_users": 5000,
+    "earliest_timestamp_ms": 983248953000,
+    "latest_timestamp_ms": 1678989540788,
+    "earliest_timestamp_utc": "2001-02-27T04:42:33+00:00",
+    "latest_timestamp_utc": "2023-03-16T17:59:00.788000+00:00"
+  },
+  "valid": {
+    "raw_rows": 1641026,
+    "valid_rows": 1641026,
+    "empty_histories": 0,
+    "history_items": 67131,
+    "target_in_history": 0,
+    "repeated_history_items": 0,
+    "clean_rows": 5000,
+    "valid_rows_excluded_by_subset": 1636026,
+    "selected_unique_users": 5000,
+    "earliest_timestamp_ms": 1221687191000,
+    "latest_timestamp_ms": 1679002038949,
+    "earliest_timestamp_utc": "2008-09-17T21:33:11+00:00",
+    "latest_timestamp_utc": "2023-03-16T21:27:18.949000+00:00"
+  },
+  "test": {
+    "raw_rows": 1641026,
+    "valid_rows": 1641026,
+    "empty_histories": 0,
+    "history_items": 72131,
+    "target_in_history": 0,
+    "repeated_history_items": 0,
+    "clean_rows": 5000,
+    "valid_rows_excluded_by_subset": 1636026,
+    "selected_unique_users": 5000,
+    "earliest_timestamp_ms": 1269311633000,
+    "latest_timestamp_ms": 1679106908237,
+    "earliest_timestamp_utc": "2010-03-23T02:33:53+00:00",
+    "latest_timestamp_utc": "2023-03-18T02:35:08.237000+00:00"
+  },
+  "selection": {
+    "max_users": 5000,
+    "method": "First valid train users in file order; all of their train/valid/test rows are kept",
+    "selected_users": 5000
+  },
+  "product_checks": {
+    "target_product_ids_in_selected_records": 45930,
+    "unique_history_product_ids": 43686,
+    "history_product_ids_not_seen_as_a_target_in_selected_records": 0
+  },
+  "chronology": {
+    "train_before_valid": false,
+    "valid_before_test": false,
+    "note": "Global split ranges can overlap across users. The baseline uses only source events strictly before each individual evaluation timestamp."
+  }
+}

@@ -1,0 +1,13 @@
+instance_id,model,benefit_probability,predicted_benefit,split
+1,logistic_regression,0.8986638802739159,1,validation_smoke_only
+4,logistic_regression,0.4478169988738953,0,validation_smoke_only
+8,logistic_regression,0.6257663468752115,1,validation_smoke_only
+14,logistic_regression,0.0002456451638604677,0,validation_smoke_only
+16,logistic_regression,0.00120862987819851,0,validation_smoke_only
+17,logistic_regression,0.7780827971117722,1,validation_smoke_only
+1,random_forest,0.6316269841269841,1,validation_smoke_only
+4,random_forest,0.5096428571428572,1,validation_smoke_only
+8,random_forest,0.3529761904761905,0,validation_smoke_only
+14,random_forest,0.30690476190476196,0,validation_smoke_only
+16,random_forest,0.39983333333333343,0,validation_smoke_only
+17,random_forest,0.6620238095238095,1,validation_smoke_only

@@ -1,0 +1,6 @@
+{
+  "threshold": 0.5,
+  "rule": "Rs if probability > threshold; otherwise Rb",
+  "scope": "Whole ranking only; preserve selected order and scores",
+  "threshold_status": "Initial development setting; not optimized"
+}
